@@ -1,0 +1,5 @@
+﻿  FileName.cpp
+D:\навчання\Алгоритмізація та програмування\ЛБ№12.3 (А)\ЛБ№12.3 (А)\FileName.cpp(206,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\навчання\Алгоритмізація та програмування\ЛБ№12.3 (А)\ЛБ№12.3 (А)\FileName.cpp(246,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\навчання\Алгоритмізація та програмування\ЛБ№12.3 (А)\ЛБ№12.3 (А)\FileName.cpp(313,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  ЛБ№12.3 (А).vcxproj -> D:\навчання\Алгоритмізація та програмування\ЛБ№12.3 (А)\ЛБ№12.3 (А)\x64\Debug\ЛБ№12.3 (А).exe
